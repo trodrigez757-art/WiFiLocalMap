@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env/
+
+build/
+dist/
+*.exe
+*.spec.bak
+
+# Local network exports and captures may contain identifying information.
+*.csv
+*.pcap
+*.pcapng
+*.log
+/test1x/
+/erno1.csv
+
+# Local editor and OS files.
+.vscode/
+.idea/
+*.lnk
+Thumbs.db
+Desktop.ini
+
